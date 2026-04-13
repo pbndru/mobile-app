@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="2340" viewBox="0 0 360 780">
+  <rect width="100%" height="100%" fill="#fff"/>
+  <rect x="12" y="12" width="336" height="64" rx="8" fill="#e6f7ff" stroke="#99d6ff"/>
+  <text x="24" y="52" font-family="Arial" font-size="14" fill="#005b8a">Child Home — Simple Launcher</text>
+
+  <!-- Large app tiles -->
+  <rect x="16" y="92" width="160" height="160" rx="16" fill="#fff2cc" stroke="#ffd66b"/>
+  <text x="36" y="160" font-size="12" fill="#7a4a00">App A</text>
+  <rect x="184" y="92" width="160" height="160" rx="16" fill="#fff2cc" stroke="#ffd66b"/>
+  <text x="204" y="160" font-size="12" fill="#7a4a00">App B</text>
+
+  <rect x="16" y="264" width="160" height="160" rx="16" fill="#e8ffe6" stroke="#7be08c"/>
+  <text x="36" y="332" font-size="12" fill="#23603b">App C</text>
+  <rect x="184" y="264" width="160" height="160" rx="16" fill="#e8ffe6" stroke="#7be08c"/>
+  <text x="204" y="332" font-size="12" fill="#23603b">App D</text>
+
+  <!-- Bottom nav simplified -->
+  <rect x="12" y="564" width="336" height="72" rx="12" fill="#f0f8ff" stroke="#cfe9ff"/>
+  <circle cx="72" cy="600" r="18" fill="#ffd66b"/>
+  <circle cx="180" cy="600" r="18" fill="#99d6ff"/>
+  <circle cx="288" cy="600" r="18" fill="#7be08c"/>
+  <text x="60" y="640" font-size="10" fill="#666">Home</text>
+  <text x="168" y="640" font-size="10" fill="#666">Games</text>
+  <text x="276" y="640" font-size="10" fill="#666">Parents</text>
+
+  <!-- Simple header hint -->
+  <text x="24" y="92" font-size="10" fill="#999">Large tiles, minimal text, high contrast</text>
+</svg>
